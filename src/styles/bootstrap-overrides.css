@@ -1,0 +1,46 @@
+﻿/* Custom styles for Job Application Tracker */
+:root {
+  --navy: #2F4156;
+  --teal: #5E7C8D;
+  --teal-alt: #567C8D;
+  --beige: #5EFE8B;
+  --sky-blue: #C9D9E6;
+  --white: #EFFEE;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: var(--navy);
+}
+
+.nav-custom {
+  background-color: var(--navy) !important;
+}
+
+.application-card {
+  border: 1px solid var(--sky-blue);
+}
+
+.application-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+}
+
+.my-masonry-grid {
+  display: flex;
+  margin-left: -16px;
+  width: auto;
+}
+
+.my-masonry-grid_column {
+  padding-left: 16px;
+}
+
+.btn-primary {
+  background-color: var(--navy);
+  border-color: var(--navy);
+}
+
+.footer {
+  background-color: var(--navy) !important;
+}
